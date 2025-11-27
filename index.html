@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💣 Mine Field</title>
+    <style>
+        p {
+            background-color: gainsboro;
+            padding: 20px;
+            border-radius: 10px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+<body>
+    <p>
+        Play | <a id="play" href="./index.html">Go</a>
+        <br>
+        Create a custom level | <a href="./custom.html">Go</a>
+        <br>
+        2 player mode | <a href="./ops/index.html">Go</a>
+        <br>
+        Saved level | <a id="save">Go</a>
+    </p>
+    <script>
+        if (localStorage.getItem('MF-save') != null) {
+            document.getElementById('save').setAttribute('href', `./custom.html${localStorage.getItem('MF-save')}`);
+        }
+
+        if (localStorage.getItem('MF-level') == null) {
+            localStorage.setItem('MF-level', '1');
+            document.getElementById('play').setAttribute('href', './levels/1.html');
+        } else {
+            document.getElementById('play').setAttribute('href', `./levels/${localStorage.getItem('MF-level')}.html`);
+        }
+    </script>
+</body>
+</html>

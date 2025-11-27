@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💣 Mine Field</title>
+    <link rel="stylesheet" href="../level.css">
+</head>
+<body>
+    <span id="mines">Mines: 3</span>
+    <span id="level">Level: 7</span>
+    <div id="tiles">
+        <div id="row1">
+            <button id="t0" class="tile">!</button>
+            <button id="t1" class="tile">!</button>
+            <button id="t2" class="tile">!</button>
+            <button id="t3" class="tile">!</button>
+            <button id="t4" class="tile">!</button>
+            <button id="t5" class="tile">!</button>
+            <button id="t6" class="tile">!</button>
+            <button id="t7" class="tile">!</button>
+            <button id="t8" class="tile">!</button>
+            <button id="t9" class="tile">!</button>
+        </div>
+        <div id="row2">
+            <button id="t10" class="tile">!</button>
+            <button id="t11" class="tile">!</button>
+            <button id="t12" class="tile">!</button>
+            <button id="t13" class="tile">!</button>
+            <button id="t14" class="tile">!</button>
+            <button id="t15" class="tile">!</button>
+            <button id="t16" class="tile">!</button>
+            <button id="t17" class="tile">!</button>
+            <button id="t18" class="tile">!</button>
+            <button id="t19" class="tile">!</button>
+        </div>
+        <div id="row3">
+            <button id="t20" class="tile">!</button>
+            <button id="t21" class="tile">!</button>
+            <button id="t22" class="house">🏠</button>
+            <button id="t23" class="tile">!</button>
+            <button id="t24" class="tile">!</button>
+            <button id="t25" class="tile">!</button>
+            <button id="t26" class="tile">!</button>
+            <button id="t27" class="tile">!</button>
+            <button id="t28" class="tile">!</button>
+            <button id="t29" class="tile">!</button>
+        </div>
+        <div id="row4">
+            <button id="t30" class="tile">!</button>
+            <button id="t31" class="tile">!</button>
+            <button id="t32" class="tile">!</button>
+            <button id="t33" class="tile">!</button>
+            <button id="t34" class="tile">!</button>
+            <button id="t35" class="tile">!</button>
+            <button id="t36" class="tile">!</button>
+            <button id="t37" class="tile">!</button>
+            <button id="t38" class="tile">!</button>
+            <button id="t39" class="tile">!</button>
+        </div>
+        <div id="row5">
+            <button id="t40" class="tile">!</button>
+            <button id="t41" class="tile">!</button>
+            <button id="t42" class="tile">!</button>
+            <button id="t43" class="tile">!</button>
+            <button id="t44" class="tile">!</button>
+            <button id="t45" class="tile">!</button>
+            <button id="t46" class="tile">!</button>
+            <button id="t47" class="tile">!</button>
+            <button id="t48" class="tile">!</button>
+            <button id="t49" class="tile">!</button>
+        </div>
+        <div id="row6">
+            <button id="t50" class="tile">!</button>
+            <button id="t51" class="tile">!</button>
+            <button id="t52" class="tile">!</button>
+            <button id="t53" class="tile">!</button>
+            <button id="t54" class="tile">!</button>
+            <button id="t55" class="tile">!</button>
+            <button id="t56" class="tile">!</button>
+            <button id="t57" class="tile">!</button>
+            <button id="t58" class="house">🏠</button>
+            <button id="t59" class="tile">!</button>
+        </div>
+        <div id="row7">
+            <button id="t60" class="tile">!</button>
+            <button id="t61" class="tile">!</button>
+            <button id="t62" class="tile">!</button>
+            <button id="t63" class="tile">!</button>
+            <button id="t64" class="tile">!</button>
+            <button id="t65" class="tile">!</button>
+            <button id="t66" class="tile">!</button>
+            <button id="t67" class="tile">!</button>
+            <button id="t68" class="tile">!</button>
+            <button id="t69" class="tile">!</button>
+        </div>
+    </div>
+    <button id="start">Start</button>
+    <a href="../index.html">&lt; Back</a>
+    <div id="message"></div>
+    <script src="../script.js"></script>
+    <script>
+        setMines(3);
+        setEnemies(3);
+
+        document.getElementById('start').addEventListener('click', () => {
+            if (mines == 0 && gameStarted == false) {
+                gameStarted = true;
+                document.getElementById('start').style.display = 'none';
+
+                moveRight(50, 300);
+                moveLeft(29, 300);
+                moveDown(2, 300);
+            }
+        });
+    </script>
+</body>
+</html>

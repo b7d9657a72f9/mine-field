@@ -1,0 +1,51 @@
+#message {
+    background-color: gainsboro;
+    padding: 5px;
+    border-radius: 10px;
+    display: none;
+    justify-items: center;
+}
+
+#message button {
+    padding: 2px;
+    border-style: inset;
+}
+
+body {
+    display: grid;
+    justify-items: center;
+}
+
+button {
+    display: table-cell;
+    border-style: solid;
+    border-color: rgb(200, 200, 200);
+    padding: 8px;
+}
+
+#tiles {
+    margin: 0px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: gainsboro;
+}
+
+hr {
+    justify-self: center;
+    border-width: 3px;
+    width: 90%;
+}
+
+.house, .tile {
+    color: black;
+    background-color: gainsboro;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-bottom: 6.5px;
+    padding-top: 6.5px;
+    font-size: 13px;
+}
+
+.nomines {
+    color: red;
+}

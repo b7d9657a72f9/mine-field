@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💣 Mine Field</title>
+    <link rel="stylesheet" href="../level.css">
+</head>
+<body>
+    <span id="mines">Mines: 4</span>
+    <span id="level">Level: 6</span>
+    <div id="tiles">
+        <div id="row1">
+            <button id="t0" class="tile">🏠</button>
+            <button id="t1" class="house">🏠</button>
+            <button id="t2" class="tile">!</button>
+        </div>
+        <div id="row2">
+            <button id="t10" class="tile">!</button>
+            <button id="t11" class="tile">!</button>
+            <button id="t12" class="tile">!</button>
+        </div>
+        <div id="row3">
+            <button id="t20" class="tile">!</button>
+            <button id="t21" class="tile">!</button>
+            <button id="t22" class="tile">!</button>
+        </div>
+        <div id="row4">
+            <button id="t30" class="tile">!</button>
+            <button id="t31" class="tile">!</button>
+            <button id="t32" class="tile">!</button>
+        </div>
+        <div id="row5">
+            <button id="t40" class="tile">!</button>
+            <button id="t41" class="tile">!</button>
+            <button id="t42" class="tile">!</button>
+        </div>
+        <div id="row6">
+            <button id="t50" class="tile">!</button>
+            <button id="t51" class="tile">!</button>
+            <button id="t52" class="tile">!</button>
+        </div>
+        <div id="row7">
+            <button id="t60" class="tile">!</button>
+            <button id="t61" class="tile">!</button>
+            <button id="t62" class="tile">!</button>
+        </div>
+    </div>
+    <button id="start">Start</button>
+    <a href="../index.html">&lt; Back</a>
+    <div id="message"></div>
+    <script src="../script.js"></script>
+    <script>
+        setMines(4);
+        setEnemies(4);
+
+        document.getElementById('start').addEventListener('click', () => {
+            if (mines == 0 && gameStarted == false) {
+                gameStarted = true;
+                document.getElementById('start').style.display = 'none';
+
+                moveUp(51, 300);
+                moveUp(60, 300);
+                moveUp(61, 300);
+                moveUp(62, 300);
+            }
+        });
+    </script>
+</body>
+</html>
